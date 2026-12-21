@@ -4,6 +4,8 @@
 
 Pattr is a social networking web application for creating a profile, sharing updates, and connecting with other people. Its name takes inspiration from *patter*, a Scots word for conversation.
 
+![Pattr member profile and social feed](assets/pattr-hero.png)
+
 | | |
 | --- | --- |
 | **Live demo** | [Open Pattr](http://mayar.abertay.ac.uk/~2408768/pattr/) |
